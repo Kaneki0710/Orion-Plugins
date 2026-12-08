@@ -1,0 +1,12 @@
+{
+  "plugins": [
+    {
+      "id": "temas_barra",
+      "nome": "Temas da barra",
+      "descricao": "Combinações de cores prontas para os estilos Mac, Windows 11 e Windows 10 da barra do Orion.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "sha256": "cbd352199d7b244652e9cc74d3b46b3c3fa5cb20bb5e3950e5cef58580915f27"
+    }
+  ]
+}
