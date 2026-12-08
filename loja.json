@@ -11,6 +11,17 @@
       "sha256": "16904d942a22186eea0ae31ade40c3f9b215884d94b6c715d1e0ba57d3912fbb"
     },
     {
+      "id": "orion_viewer",
+      "nome": "Orion Viewer",
+      "descricao": "Visualizador de imagens rápido e leve: PNG, JPG, GIF animado, WebP, HEIC, BMP, TIFF e ícones. Abre na hora, com zoom suave.",
+      "versao": "0.1",
+      "autor": "Orion",
+      "icone": "camera",
+      "detalhes": "Feito em Rust e desenhado pela placa de vídeo, então abre na hora e gasta pouca memória. Rodinha do mouse: zoom no ponto do mouse. Arrastar: mover. Duplo clique: tamanho real / caber na janela. Setas ou Ctrl + rodinha: imagem anterior e próxima da mesma pasta. F ou F11: tela cheia. Ctrl+O: abrir outro arquivo. Você também pode arrastar um arquivo para a janela ou pedir por voz: \"Orion, abre o Orion Viewer\". WebP, HEIC e AVIF precisam das extensões gratuitas da Microsoft Store. Vídeos e textos chegam nas próximas versões.",
+      "app": "orion_viewer.exe",
+      "sha256": "40f474265021cc60beb2472949a355319fc309cdfd9367fddbdbbaef9551a5cc"
+    },
+    {
       "id": "temas_barra",
       "nome": "Temas da barra",
       "descricao": "Combinações de cores prontas para os estilos Dock, Windows 11 e Windows 10 da barra do Orion.",
