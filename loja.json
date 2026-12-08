@@ -1,12 +1,24 @@
 {
   "plugins": [
     {
+      "id": "monitor_sistema",
+      "nome": "Monitor do sistema",
+      "descricao": "Mostra o uso de CPU, memória, GPU e disco na barra de cima do estilo Dock. Clique nos números para abrir o Gerenciador de Tarefas.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "velocidade",
+      "detalhes": "Os números aparecem do lado direito da barra de cima do estilo Dock e são atualizados a cada 2 segundos, sem pesar no PC. Disco é quanto do disco do Windows está ocupado; GPU é o mesmo número do Gerenciador de Tarefas. Desligue o plugin para esconder.",
+      "sha256": "16904d942a22186eea0ae31ade40c3f9b215884d94b6c715d1e0ba57d3912fbb"
+    },
+    {
       "id": "temas_barra",
       "nome": "Temas da barra",
       "descricao": "Combinações de cores prontas para os estilos Dock, Windows 11 e Windows 10 da barra do Orion.",
       "versao": "1.1",
       "autor": "Orion",
-      "sha256": "74f054cdc47b9a14227081e60a653d2177d98e12b0bf4bcfa6052afb8444e3ae"
+      "icone": "aparencia",
+      "detalhes": "Traz 9 temas: Grafite, Aurora e Areia (estilo Dock), Mica, Meia-noite e Ametista (Windows 11), Clássico azul, Floresta e Brasa (Windows 10). Aplique em Configurações > Plugins ou por voz: \"Orion, usa o tema Aurora na barra\".",
+      "sha256": "e291a83ef4a5e8478b63b1ace4f0ac325e3e1f38c3d2ddf72310a090d5c994a3"
     }
   ]
 }
