@@ -13,13 +13,13 @@
     {
       "id": "orion_viewer",
       "nome": "Orion Viewer",
-      "descricao": "Visualizador de imagens rápido e leve: PNG, JPG, GIF animado, WebP, HEIC, BMP, TIFF e ícones. Abre na hora, com zoom suave.",
-      "versao": "0.1",
+      "descricao": "Abre fotos, GIFs, vídeos, músicas, textos, código e PDF num lugar só. Aparece como \"Orion\" no \"Abrir com\" do Windows.",
+      "versao": "0.2",
       "autor": "Orion",
       "icone": "camera",
-      "detalhes": "Feito em Rust e desenhado pela placa de vídeo, então abre na hora e gasta pouca memória. Rodinha do mouse: zoom no ponto do mouse. Arrastar: mover. Duplo clique: tamanho real / caber na janela. Setas ou Ctrl + rodinha: imagem anterior e próxima da mesma pasta. F ou F11: tela cheia. Ctrl+O: abrir outro arquivo. Você também pode arrastar um arquivo para a janela ou pedir por voz: \"Orion, abre o Orion Viewer\". WebP, HEIC e AVIF precisam das extensões gratuitas da Microsoft Store. Vídeos e textos chegam nas próximas versões.",
+      "detalhes": "Feito em Rust e desenhado pela placa de vídeo: abre na hora e gasta pouca memória.\n\nFotos e GIFs: zoom com a rodinha no ponto do mouse, arrastar para mover, duplo clique para tamanho real, R para girar, S para apresentação, I para informações, copiar o arquivo, usar como papel de parede, mostrar na pasta e mandar para a Lixeira (sempre pergunta antes).\n\nVídeos e músicas: espaço ou clique para tocar/pausar, setas para voltar/avançar 5 s, J/L 10 s, ↑/↓ volume, M mudo, R repetir, \".\" muda a velocidade (0,5x a 2x), duplo clique para tela cheia.\n\nTextos, Markdown, código (com cores e números de linha) e PDF: rodinha para rolar, Ctrl + rodinha para aumentar a letra ou o zoom.\n\nEnquanto o plugin estiver ligado, o \"Orion\" aparece no \"Abrir com\" do Windows; desligar ou desinstalar tira ele de lá. WebP, HEIC e AVIF precisam das extensões gratuitas da Microsoft Store.",
       "app": "orion_viewer.exe",
-      "sha256": "40f474265021cc60beb2472949a355319fc309cdfd9367fddbdbbaef9551a5cc"
+      "sha256": "4d8d833c952dfda08c4ac5ecf6e76ca811a34287666eae0596f8a58815c9cee9"
     },
     {
       "id": "temas_barra",
