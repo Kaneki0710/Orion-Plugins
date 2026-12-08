@@ -3,10 +3,10 @@
     {
       "id": "temas_barra",
       "nome": "Temas da barra",
-      "descricao": "Combinações de cores prontas para os estilos Mac, Windows 11 e Windows 10 da barra do Orion.",
-      "versao": "1.0",
+      "descricao": "Combinações de cores prontas para os estilos Dock, Windows 11 e Windows 10 da barra do Orion.",
+      "versao": "1.1",
       "autor": "Orion",
-      "sha256": "cbd352199d7b244652e9cc74d3b46b3c3fa5cb20bb5e3950e5cef58580915f27"
+      "sha256": "74f054cdc47b9a14227081e60a653d2177d98e12b0bf4bcfa6052afb8444e3ae"
     }
   ]
 }
