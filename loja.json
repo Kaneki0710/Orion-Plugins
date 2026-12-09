@@ -3,12 +3,12 @@
     {
       "id": "dock_tools",
       "nome": "Dock Tools",
-      "descricao": "Mais opções para o estilo Dock: dock na esquerda ou na direita da tela e fundo cobrindo a tela toda.",
-      "versao": "1.0",
+      "descricao": "Mais opções para o estilo Dock: lado da tela, tela toda, cantos, tamanho, esconder e sem a barra de cima.",
+      "versao": "1.1",
       "autor": "Orion",
       "icone": "aparencia",
-      "detalhes": "Depois de instalar, clique em Configurar no plugin. As opções valem no estilo Dock; desligando o plugin, o dock volta para baixo e ao tamanho normal.",
-      "sha256": "7cfe98a0daa701d37d9fbb2da34f772a16f744f4ad2bd626eb8d5fee2afd51cd"
+      "detalhes": "Depois de instalar, clique em Configurar no plugin. As opções valem no estilo Dock; desligando o plugin, o dock volta para baixo, ao tamanho normal e com a barra de cima.",
+      "sha256": "be885356fba613f6e741f23a676bacab022587bcdc640188f1cc4425016e8c37"
     },
     {
       "id": "monitor_sistema",
