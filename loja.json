@@ -1,6 +1,16 @@
 {
   "plugins": [
     {
+      "id": "dock_tools",
+      "nome": "Dock Tools",
+      "descricao": "Mais opções para o estilo Dock: dock na esquerda ou na direita da tela e fundo cobrindo a tela toda.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Depois de instalar, clique em Configurar no plugin. As opções valem no estilo Dock; desligando o plugin, o dock volta para baixo e ao tamanho normal.",
+      "sha256": "7cfe98a0daa701d37d9fbb2da34f772a16f744f4ad2bd626eb8d5fee2afd51cd"
+    },
+    {
       "id": "monitor_sistema",
       "nome": "Monitor do sistema",
       "descricao": "Mostra o uso de CPU, memória, GPU e disco na barra de cima do estilo Dock. Clique nos números para abrir o Gerenciador de Tarefas.",
@@ -22,6 +32,295 @@
       "sha256": "bdff22e218bcb9982110539aa12b74de40a6bcbf6638803fda7cb40c6cb9179e"
     },
     {
+      "id": "tema_catppuccin",
+      "nome": "Tema Catppuccin Mocha",
+      "descricao": "Tons pastel sobre fundo escuro e aconchegante, com a fonte Nunito.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: Catppuccin Mocha, Catppuccin Pêssego. Vem com a fonte Nunito (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "Catppuccin Mocha",
+          "estilo": "dock",
+          "cor_fundo": "#1e1e2e",
+          "cor_botao_hover": "#313244",
+          "cor_botao_ativo": "#45475a",
+          "cor_destaque": "#cba6f7",
+          "cor_texto": "#cdd6f4",
+          "opacidade": 220,
+          "fonte": "Nunito",
+          "efeito_vidro": false
+        },
+        {
+          "nome": "Catppuccin Pêssego",
+          "estilo": "win11",
+          "cor_fundo": "#1e1e2e",
+          "cor_botao_hover": "#313244",
+          "cor_botao_ativo": "#45475a",
+          "cor_destaque": "#fab387",
+          "cor_texto": "#cdd6f4",
+          "opacidade": 240,
+          "fonte": "Nunito",
+          "efeito_vidro": false
+        }
+      ],
+      "sha256": "813dd0e7c852a367d9e5b9440b3915c032d515ccf6b7b70dca653dc2848ca8c7"
+    },
+    {
+      "id": "tema_dracula",
+      "nome": "Tema Drácula",
+      "descricao": "Roxo e rosa sobre cinza-escuro, inspirado no tema Dracula, com a fonte Fira Code.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: Drácula, Drácula Rosa. Vem com a fonte Fira Code (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "Drácula",
+          "estilo": "win11",
+          "cor_fundo": "#282a36",
+          "cor_botao_hover": "#343746",
+          "cor_botao_ativo": "#44475a",
+          "cor_destaque": "#bd93f9",
+          "cor_texto": "#f8f8f2",
+          "opacidade": 245,
+          "fonte": "Fira Code",
+          "efeito_vidro": false
+        },
+        {
+          "nome": "Drácula Rosa",
+          "estilo": "win10",
+          "cor_fundo": "#21222c",
+          "cor_botao_hover": "#343746",
+          "cor_botao_ativo": "#44475a",
+          "cor_destaque": "#ff79c6",
+          "cor_texto": "#f8f8f2",
+          "opacidade": 250,
+          "fonte": "Fira Code",
+          "efeito_vidro": false
+        }
+      ],
+      "sha256": "1cf01d5c7a8e31c4be40dbde399e8024ac6ee6fb0eb3f1cf8a0fadce7791cc83"
+    },
+    {
+      "id": "tema_github",
+      "nome": "Tema GitHub Escuro",
+      "descricao": "Cores do modo escuro do GitHub: fundo grafite-azulado, azul de destaque e fonte Inter.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: GitHub Escuro, GitHub Dimmed. Vem com a fonte Inter (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "GitHub Escuro",
+          "estilo": "win11",
+          "cor_fundo": "#0d1117",
+          "cor_botao_hover": "#161b22",
+          "cor_botao_ativo": "#21262d",
+          "cor_destaque": "#2f81f7",
+          "cor_texto": "#e6edf3",
+          "opacidade": 250,
+          "fonte": "Inter",
+          "efeito_vidro": false
+        },
+        {
+          "nome": "GitHub Dimmed",
+          "estilo": "win11",
+          "cor_fundo": "#22272e",
+          "cor_botao_hover": "#2d333b",
+          "cor_botao_ativo": "#373e47",
+          "cor_destaque": "#539bf5",
+          "cor_texto": "#adbac7",
+          "opacidade": 245,
+          "fonte": "Inter",
+          "efeito_vidro": false
+        }
+      ],
+      "sha256": "761bd4b1eda2beceb12a54d67d5f9fb86ee587c730fbecdb1799fd7e1c036372"
+    },
+    {
+      "id": "tema_hyperglass",
+      "nome": "Tema Hyperglass",
+      "descricao": "Barra totalmente transparente com um desfoque leve do que está atrás: só os ícones e o texto aparecem.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: Hyperglass, Hyperglass Dock. Vem com a fonte Space Grotesk (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "Hyperglass",
+          "estilo": "win11",
+          "cor_fundo": "#0b0e14",
+          "cor_botao_hover": "#ffffff",
+          "cor_botao_ativo": "#2c3340",
+          "cor_destaque": "#a6e3ff",
+          "cor_texto": "#ffffff",
+          "opacidade": 22,
+          "fonte": "Space Grotesk",
+          "efeito_vidro": true,
+          "linha_topo": true
+        },
+        {
+          "nome": "Hyperglass Dock",
+          "estilo": "dock",
+          "cor_fundo": "#0b0e14",
+          "cor_botao_hover": "#2c3340",
+          "cor_botao_ativo": "#2c3340",
+          "cor_destaque": "#a6e3ff",
+          "cor_texto": "#ffffff",
+          "opacidade": 30,
+          "fonte": "Space Grotesk",
+          "efeito_vidro": true
+        }
+      ],
+      "sha256": "50eecc35471bf64aa21e39a015c7f0eb41539e500db9860f945fc46fc7d9d4b6"
+    },
+    {
+      "id": "tema_nord",
+      "nome": "Tema Nord",
+      "descricao": "Azuis gelados do Ártico, calmos e de bom contraste, com a fonte Rubik.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: Nord, Nord Aurora. Vem com a fonte Rubik (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "Nord",
+          "estilo": "win11",
+          "cor_fundo": "#2e3440",
+          "cor_botao_hover": "#3b4252",
+          "cor_botao_ativo": "#434c5e",
+          "cor_destaque": "#88c0d0",
+          "cor_texto": "#eceff4",
+          "opacidade": 240,
+          "fonte": "Rubik",
+          "efeito_vidro": false
+        },
+        {
+          "nome": "Nord Aurora",
+          "estilo": "dock",
+          "cor_fundo": "#2e3440",
+          "cor_botao_hover": "#3b4252",
+          "cor_botao_ativo": "#434c5e",
+          "cor_destaque": "#a3be8c",
+          "cor_texto": "#eceff4",
+          "opacidade": 215,
+          "fonte": "Rubik",
+          "efeito_vidro": false
+        }
+      ],
+      "sha256": "1c2e063f6961ea93d6f924e11f47cc72cb8870846235006fa1bf21e5f607dba8"
+    },
+    {
+      "id": "tema_solarized",
+      "nome": "Tema Solarized",
+      "descricao": "A paleta clássica Solarized escura, com cores precisas e a fonte Manrope.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: Solarized, Solarized Âmbar. Vem com a fonte Manrope (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "Solarized",
+          "estilo": "win10",
+          "cor_fundo": "#002b36",
+          "cor_botao_hover": "#073642",
+          "cor_botao_ativo": "#0b4552",
+          "cor_destaque": "#268bd2",
+          "cor_texto": "#eee8d5",
+          "opacidade": 252,
+          "fonte": "Manrope",
+          "efeito_vidro": false
+        },
+        {
+          "nome": "Solarized Âmbar",
+          "estilo": "win10",
+          "cor_fundo": "#002b36",
+          "cor_botao_hover": "#073642",
+          "cor_botao_ativo": "#0b4552",
+          "cor_destaque": "#b58900",
+          "cor_texto": "#eee8d5",
+          "opacidade": 252,
+          "fonte": "Manrope",
+          "efeito_vidro": false
+        }
+      ],
+      "sha256": "8235c7f83fcbe55d7204abb1d5302519c3931591cfacebae701ac2056975f4b1"
+    },
+    {
+      "id": "tema_spotify",
+      "nome": "Tema Spotify Verde",
+      "descricao": "Preto profundo com o verde vivo do Spotify e fonte Montserrat.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: Spotify Verde, Spotify Dock. Vem com a fonte Montserrat (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "Spotify Verde",
+          "estilo": "win11",
+          "cor_fundo": "#121212",
+          "cor_botao_hover": "#1f1f1f",
+          "cor_botao_ativo": "#2a2a2a",
+          "cor_destaque": "#1ed760",
+          "cor_texto": "#ffffff",
+          "opacidade": 252,
+          "fonte": "Montserrat",
+          "efeito_vidro": false
+        },
+        {
+          "nome": "Spotify Dock",
+          "estilo": "dock",
+          "cor_fundo": "#121212",
+          "cor_botao_hover": "#232323",
+          "cor_botao_ativo": "#2a2a2a",
+          "cor_destaque": "#1ed760",
+          "cor_texto": "#ffffff",
+          "opacidade": 225,
+          "fonte": "Montserrat",
+          "efeito_vidro": false
+        }
+      ],
+      "sha256": "27d1f217b930572ae77c67c923340acf064c7ee86357224288373dbbed981a38"
+    },
+    {
+      "id": "tema_tokyo_night",
+      "nome": "Tema Tokyo Night",
+      "descricao": "Noite azul-arroxeada com luzes de neon suaves, com a fonte Outfit.",
+      "versao": "1.0",
+      "autor": "Orion",
+      "icone": "aparencia",
+      "detalhes": "Traz 2 temas: Tokyo Night, Tokyo Neon. Vem com a fonte Outfit (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
+      "temas_barra": [
+        {
+          "nome": "Tokyo Night",
+          "estilo": "win11",
+          "cor_fundo": "#1a1b26",
+          "cor_botao_hover": "#24283b",
+          "cor_botao_ativo": "#292e42",
+          "cor_destaque": "#7aa2f7",
+          "cor_texto": "#c0caf5",
+          "opacidade": 242,
+          "fonte": "Outfit",
+          "efeito_vidro": false
+        },
+        {
+          "nome": "Tokyo Neon",
+          "estilo": "win11",
+          "cor_fundo": "#16161e",
+          "cor_botao_hover": "#24283b",
+          "cor_botao_ativo": "#292e42",
+          "cor_destaque": "#bb9af7",
+          "cor_texto": "#c0caf5",
+          "opacidade": 200,
+          "fonte": "Outfit",
+          "efeito_vidro": true
+        }
+      ],
+      "sha256": "1c75d98c05810343c8c7085d71a08c814aba51ea53c32d1f19ffc7ab676f9af9"
+    },
+    {
       "id": "temas_barra",
       "nome": "Temas da barra",
       "descricao": "Combinações de cores prontas para os estilos Dock, Windows 11 e Windows 10 da barra do Orion.",
@@ -29,6 +328,90 @@
       "autor": "Orion",
       "icone": "aparencia",
       "detalhes": "Traz 9 temas: Grafite, Aurora e Areia (estilo Dock), Mica, Meia-noite e Ametista (Windows 11), Clássico azul, Floresta e Brasa (Windows 10). Aplique em Configurações > Plugins ou por voz: \"Orion, usa o tema Aurora na barra\".",
+      "temas_barra": [
+        {
+          "nome": "Grafite",
+          "estilo": "dock",
+          "cor_fundo": "#2a2b31",
+          "cor_botao_hover": "#3a3b42",
+          "cor_botao_ativo": "#3a3b42",
+          "cor_destaque": "#0a84ff",
+          "opacidade": 205
+        },
+        {
+          "nome": "Aurora",
+          "estilo": "dock",
+          "cor_fundo": "#121a2b",
+          "cor_botao_hover": "#1d2840",
+          "cor_botao_ativo": "#1d2840",
+          "cor_destaque": "#7ee7c7",
+          "opacidade": 215
+        },
+        {
+          "nome": "Areia",
+          "estilo": "dock",
+          "cor_fundo": "#2b2520",
+          "cor_botao_hover": "#3a3029",
+          "cor_botao_ativo": "#3a3029",
+          "cor_destaque": "#f0b86e",
+          "opacidade": 210
+        },
+        {
+          "nome": "Mica",
+          "estilo": "win11",
+          "cor_fundo": "#202020",
+          "cor_botao_hover": "#2d2d2d",
+          "cor_botao_ativo": "#2d2d2d",
+          "cor_destaque": "#60cdff",
+          "opacidade": 225,
+          "efeito_vidro": true
+        },
+        {
+          "nome": "Meia-noite",
+          "estilo": "win11",
+          "cor_fundo": "#0b1220",
+          "cor_botao_hover": "#16223a",
+          "cor_botao_ativo": "#16223a",
+          "cor_destaque": "#8ab4ff",
+          "opacidade": 245
+        },
+        {
+          "nome": "Ametista",
+          "estilo": "win11",
+          "cor_fundo": "#1a1424",
+          "cor_botao_hover": "#2a2038",
+          "cor_botao_ativo": "#2a2038",
+          "cor_destaque": "#c792ea",
+          "opacidade": 240
+        },
+        {
+          "nome": "Clássico azul",
+          "estilo": "win10",
+          "cor_fundo": "#000000",
+          "cor_botao_hover": "#1f1f1f",
+          "cor_botao_ativo": "#2b2b2b",
+          "cor_destaque": "#0078d4",
+          "opacidade": 255
+        },
+        {
+          "nome": "Floresta",
+          "estilo": "win10",
+          "cor_fundo": "#0f1a14",
+          "cor_botao_hover": "#1c3024",
+          "cor_botao_ativo": "#24402f",
+          "cor_destaque": "#7ee787",
+          "opacidade": 250
+        },
+        {
+          "nome": "Brasa",
+          "estilo": "win10",
+          "cor_fundo": "#1a0f0d",
+          "cor_botao_hover": "#2e1a16",
+          "cor_botao_ativo": "#3d221c",
+          "cor_destaque": "#ff7b54",
+          "opacidade": 250
+        }
+      ],
       "sha256": "e291a83ef4a5e8478b63b1ace4f0ac325e3e1f38c3d2ddf72310a090d5c994a3"
     }
   ]
