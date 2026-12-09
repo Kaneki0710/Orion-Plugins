@@ -24,12 +24,12 @@
       "id": "orion_viewer",
       "nome": "Orion Viewer",
       "descricao": "Abre fotos, GIFs, vídeos, músicas, textos, código e PDF num lugar só. Aparece como \"Orion\" no \"Abrir com\" do Windows.",
-      "versao": "0.3",
+      "versao": "0.4",
       "autor": "Orion",
       "icone": "camera",
       "detalhes": "Feito em Rust e desenhado pela placa de vídeo: abre na hora e gasta pouca memória.\n\nFotos e GIFs: zoom com a rodinha no ponto do mouse, arrastar para mover, duplo clique para tamanho real, R para girar, S para apresentação, I para informações, copiar o arquivo, usar como papel de parede, mostrar na pasta e mandar para a Lixeira (sempre pergunta antes).\n\nVídeos e músicas: espaço ou clique para tocar/pausar, setas para voltar/avançar 5 s, J/L 10 s, ↑/↓ volume, M mudo, R repetir, \".\" muda a velocidade (0,5x a 2x), duplo clique para tela cheia.\n\nTextos, Markdown, código (com cores e números de linha) e PDF: rodinha para rolar, Ctrl + rodinha para aumentar a letra ou o zoom.\n\nEnquanto o plugin estiver ligado, o \"Orion\" aparece no \"Abrir com\" do Windows; desligar ou desinstalar tira ele de lá. Vídeos que o Windows não sabe tocar (HEVC/H.265 do OBS e de celulares, por exemplo) tocam pelo ffmpeg que vem junto, sem instalar nada. WebP, HEIC e AVIF precisam das extensões gratuitas da Microsoft Store.",
       "app": "orion_viewer.exe",
-      "sha256": "2e0c99911f27d5d73f8b9e8c0d1a39492e6bb7af8f124c645d73c6723d0044a5"
+      "sha256": "a76504cd3a8fddcfb5353f42135b05c8208e885b295e190caabf125266319272"
     },
     {
       "id": "tema_catppuccin",
