@@ -29,7 +29,7 @@
       "icone": "camera",
       "detalhes": "Feito em Rust e desenhado pela placa de vídeo: abre na hora e gasta pouca memória.\n\nFotos e GIFs: zoom com a rodinha no ponto do mouse, arrastar para mover, duplo clique para tamanho real, R para girar, S para apresentação, I para informações, copiar o arquivo, usar como papel de parede, mostrar na pasta e mandar para a Lixeira (sempre pergunta antes).\n\nVídeos e músicas: espaço ou clique para tocar/pausar, setas para voltar/avançar 5 s, J/L 10 s, ↑/↓ volume, M mudo, R repetir, \".\" muda a velocidade (0,5x a 2x), duplo clique para tela cheia.\n\nTextos, Markdown, código (com cores e números de linha) e PDF: rodinha para rolar, Ctrl + rodinha para aumentar a letra ou o zoom.\n\nEnquanto o plugin estiver ligado, o \"Orion\" aparece no \"Abrir com\" do Windows; desligar ou desinstalar tira ele de lá. Vídeos que o Windows não sabe tocar (HEVC/H.265 do OBS e de celulares, por exemplo) tocam pelo ffmpeg que vem junto, sem instalar nada. WebP, HEIC e AVIF precisam das extensões gratuitas da Microsoft Store.",
       "app": "orion_viewer.exe",
-      "sha256": "bdff22e218bcb9982110539aa12b74de40a6bcbf6638803fda7cb40c6cb9179e"
+      "sha256": "2e0c99911f27d5d73f8b9e8c0d1a39492e6bb7af8f124c645d73c6723d0044a5"
     },
     {
       "id": "tema_catppuccin",
@@ -143,7 +143,7 @@
       "id": "tema_hyperglass",
       "nome": "Tema Hyperglass",
       "descricao": "Barra totalmente transparente com um desfoque leve do que está atrás: só os ícones e o texto aparecem.",
-      "versao": "1.0",
+      "versao": "1.1",
       "autor": "Orion",
       "icone": "aparencia",
       "detalhes": "Traz 2 temas: Hyperglass, Hyperglass Dock. Vem com a fonte Space Grotesk (licença livre OFL), usada só pela barra, sem instalar no Windows. Depois de aplicar, dá para trocar a fonte em Configurações > Barra.",
@@ -159,7 +159,8 @@
           "opacidade": 22,
           "fonte": "Space Grotesk",
           "efeito_vidro": true,
-          "linha_topo": true
+          "linha_topo": true,
+          "menu_opacidade": 150
         },
         {
           "nome": "Hyperglass Dock",
@@ -171,10 +172,11 @@
           "cor_texto": "#ffffff",
           "opacidade": 30,
           "fonte": "Space Grotesk",
-          "efeito_vidro": true
+          "efeito_vidro": true,
+          "menu_opacidade": 150
         }
       ],
-      "sha256": "50eecc35471bf64aa21e39a015c7f0eb41539e500db9860f945fc46fc7d9d4b6"
+      "sha256": "091533631435a4f935beb33e3e4513829396e9ac60622db23442d23182811ce4"
     },
     {
       "id": "tema_nord",
